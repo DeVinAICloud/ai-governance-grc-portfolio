@@ -1,7 +1,7 @@
 # EXECUTIVE RISK DECISION MEMORANDUM
 
 **TO:** Chief Information Security Officer (CISO); VP of Finance; Enterprise Risk Committee  
-**FROM:** Devin Sanford, AI Governance, Risk & Compliance (GRC) Analyst  
+**FROM:** DeVin Sanford, AI Governance, Risk & Compliance (GRC) Analyst  
 **DATE:** December 2026  
 **SUBJECT:** Conditional Risk Approval — *FinSummarize AI* Enterprise Deployment  
 
