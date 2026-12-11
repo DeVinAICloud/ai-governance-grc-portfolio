@@ -2,7 +2,7 @@
 
 **Vendor / Product Evaluated:** FinSummarize AI (Enterprise Financial Document Summarization SaaS)  
 **Business Sponsor:** Corporate Finance & Treasury Operations  
-**Assessor:** Devin Sanford, AI GRC & Security Analyst  
+**Assessor:** DeVin Sanford, AI GRC & Security Analyst  
 **Frameworks Applied:** NIST AI RMF 1.0 (GOVERN 6 / MANAGE 3), NIST SP 800-53 Rev. 5 (SA-9, SR-3), OWASP Top 10 for LLMs  
 **Assessment Status:** Conditionally Approved (Inherent Risk: **High** ➔ Residual Risk: **Low-Moderate**)
 
