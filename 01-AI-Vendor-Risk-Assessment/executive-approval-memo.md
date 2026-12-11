@@ -37,6 +37,6 @@ By enforcing three binding contractual, technical, and operational controls prio
 
 | Role | Approver Name / Title | Decision | Date |
 | :--- | :--- | :---: | :--- |
-| **AI GRC Reviewer** | Devin Sanford, AI GRC & Security Analyst | **Recommended** | 2026-12-11 |
+| **AI GRC Reviewer** | DeVin Sanford, AI GRC & Security Analyst | **Recommended** | 2026-12-11 |
 | **Business Risk Owner** | Vice President, Corporate Finance | `[ ] Approved  [ ] Rejected` | ___________ |
 | **Security Approver** | Chief Information Security Officer (CISO) | `[ ] Approved  [ ] Rejected` | ___________ |
