@@ -3,7 +3,7 @@ AI Governance, Risk &amp; Compliance portfolio demonstrating enterprise AI vendo
 
 # 🛡️ AI Governance, Risk & Compliance (GRC) Portfolio
 
-**Author:** DeVin Sanford 
+**Author:** DeVin Sanford |
 **Credentials:** CompTIA SecAI+ | CompTIA Security+ (DoD 8140 / IAT Level II) | ISACA AI Auditing  
 **LinkedIn:** [linkedin.com/in/devsanford](https://linkedin.com/in/devsanford)
 
